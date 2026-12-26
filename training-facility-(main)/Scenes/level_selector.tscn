@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://2kureott15wb"]
+
+[ext_resource type="PackedScene" uid="uid://duup13gxjtf1q" path="res://Scenes/misc/level_button_scene.tscn" id="4_b8t80"]
+
+[node name="level_selector" type="Control" unique_id=925973371]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button2" parent="." unique_id=889860775 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_right = 131.0
+text = "Level 1
+"

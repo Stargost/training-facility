@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://duup13gxjtf1q"]
+
+[ext_resource type="FontFile" uid="uid://c5fg0ady1rbd" path="res://misc/VCR_OSD_MONO_1.001.ttf" id="1_hm7e4"]
+[ext_resource type="Texture2D" uid="uid://dyt8mxutsmhfu" path="res://Sprites/menu_9s_b.png" id="1_o2tf0"]
+[ext_resource type="Texture2D" uid="uid://bxn1ychlqtw5j" path="res://Sprites/block_Basic.png" id="2_18vor"]
+[ext_resource type="Script" uid="uid://dnuh5gqu4xxnv" path="res://Scripts/UI/level_button.gd" id="4_nf76c"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vgw17"]
+texture = ExtResource("1_o2tf0")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[node name="level_button" type="Button" unique_id=889860775]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 177.0
+offset_bottom = 126.0
+theme_override_fonts/font = ExtResource("1_hm7e4")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxTexture_vgw17")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_vgw17")
+theme_override_styles/hover = SubResource("StyleBoxTexture_vgw17")
+text = "LOREM IPSUM"
+icon = ExtResource("2_18vor")
+icon_alignment = 1
+vertical_icon_alignment = 0
+script = ExtResource("4_nf76c")
