@@ -1,6 +1,77 @@
 [gd_scene format=3 uid="uid://2kureott15wb"]
 
+[ext_resource type="Texture2D" uid="uid://by0jrg8844fjk" path="res://Sprites/level_screenshots/level_1.png" id="2_fx8xc"]
+[ext_resource type="Theme" uid="uid://cg11vqkqgh7yv" path="res://misc/settings_theme.tres" id="2_yk0gq"]
+[ext_resource type="Texture2D" uid="uid://dyt8mxutsmhfu" path="res://Sprites/menu_9s_b.png" id="3_b8t80"]
+[ext_resource type="Texture2D" uid="uid://bfxbx1e01mx" path="res://Sprites/level_screenshots/level_2.png" id="3_xkew5"]
 [ext_resource type="PackedScene" uid="uid://duup13gxjtf1q" path="res://Scenes/misc/level_button_scene.tscn" id="4_b8t80"]
+[ext_resource type="Texture2D" uid="uid://cgtffpgkiunjd" path="res://Sprites/level_screenshots/level_3.png" id="4_yehwe"]
+[ext_resource type="Texture2D" uid="uid://c80fsylfn7pud" path="res://Sprites/level_screenshots/level_4.png" id="5_almye"]
+[ext_resource type="Texture2D" uid="uid://cniad6nit6epq" path="res://Sprites/level_screenshots/level_5.png" id="6_syh2p"]
+[ext_resource type="Texture2D" uid="uid://dvun88ukh5cnr" path="res://Sprites/level_screenshots/level_6.png" id="7_5jm1u"]
+[ext_resource type="Texture2D" uid="uid://5tdaw7oil28a" path="res://Sprites/level_screenshots/level_7.png" id="8_cjlu3"]
+[ext_resource type="Texture2D" uid="uid://dun3au0es7gj6" path="res://Sprites/level_screenshots/level_8.png" id="9_6xg7v"]
+[ext_resource type="Texture2D" uid="uid://cx8bpmjxj7pur" path="res://Sprites/level_screenshots/level_9.png" id="10_g7p1f"]
+[ext_resource type="Texture2D" uid="uid://bat3d32u5tghm" path="res://Sprites/level_screenshots/level_10.png" id="11_hoe5o"]
+[ext_resource type="Texture2D" uid="uid://85nowora3ndp" path="res://Sprites/level_screenshots/level_11.png" id="12_q7fwo"]
+[ext_resource type="Texture2D" uid="uid://cvc63m75xgmsu" path="res://Sprites/level_screenshots/level_12.png" id="13_oh2ye"]
+[ext_resource type="Texture2D" uid="uid://dlvtdw8c1l1hd" path="res://Sprites/level_screenshots/level_13.png" id="14_irode"]
+[ext_resource type="Texture2D" uid="uid://dry27j8c3cof7" path="res://Sprites/level_screenshots/level_14.png" id="15_2giy3"]
+[ext_resource type="Texture2D" uid="uid://clo7ss4jjuxwn" path="res://Sprites/level_screenshots/level_15.png" id="16_c8pwx"]
+[ext_resource type="FontFile" uid="uid://c5fg0ady1rbd" path="res://misc/VCR_OSD_MONO_1.001.ttf" id="18_yehwe"]
+[ext_resource type="Texture2D" uid="uid://xjdgv0djs5xv" path="res://Sprites/glyph_sheet.png" id="19_xkew5"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_27k08"]
+texture = ExtResource("3_b8t80")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ci6k1"]
+texture = ExtResource("3_b8t80")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ceoqq"]
+texture = ExtResource("3_b8t80")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tjrsu"]
+texture = ExtResource("3_b8t80")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+modulate_color = Color(0.6638241, 0.6638241, 0.6638241, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_n6tkx"]
+texture = ExtResource("3_b8t80")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_almye"]
+texture = ExtResource("3_b8t80")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+modulate_color = Color(0.6693154, 0.6693154, 0.6693154, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx8xc"]
+atlas = ExtResource("19_xkew5")
+region = Rect2(160, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xkew5"]
+atlas = ExtResource("19_xkew5")
+region = Rect2(160, 128, 32, 32)
 
 [node name="level_selector" type="Control" unique_id=925973371]
 layout_mode = 3
@@ -10,8 +81,613 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Button2" parent="." unique_id=889860775 instance=ExtResource("4_b8t80")]
+[node name="le_buttons" type="Control" parent="." unique_id=840384474]
+anchors_preset = 0
+offset_right = 800.0
+offset_bottom = 608.0
+
+[node name="normal_set_one" type="Control" parent="le_buttons" unique_id=1629344408]
+anchors_preset = 0
+offset_right = 800.0
+offset_bottom = 608.0
+
+[node name="Button2" parent="le_buttons/normal_set_one" unique_id=889860775 instance=ExtResource("4_b8t80")]
 layout_mode = 0
-offset_right = 131.0
-text = "Level 1
-"
+offset_left = 32.0
+offset_top = 104.0
+offset_right = 160.0
+offset_bottom = 208.0
+text = "Level 1"
+icon = ExtResource("2_fx8xc")
+
+[node name="Button3" parent="le_buttons/normal_set_one" unique_id=640631157 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 104.0
+offset_right = 312.0
+offset_bottom = 208.0
+text = "Level 2"
+icon = ExtResource("3_xkew5")
+
+[node name="Button4" parent="le_buttons/normal_set_one" unique_id=1788627705 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 104.0
+offset_right = 464.0
+offset_bottom = 208.0
+text = "Level 3"
+icon = ExtResource("4_yehwe")
+
+[node name="Button5" parent="le_buttons/normal_set_one" unique_id=1126654795 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 104.0
+offset_right = 616.0
+offset_bottom = 208.0
+text = "Level 4"
+icon = ExtResource("5_almye")
+
+[node name="Button6" parent="le_buttons/normal_set_one" unique_id=788803216 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 104.0
+offset_right = 768.0
+offset_bottom = 208.0
+text = "Level 5"
+icon = ExtResource("6_syh2p")
+
+[node name="Button7" parent="le_buttons/normal_set_one" unique_id=1277881512 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 232.0
+offset_right = 160.0
+offset_bottom = 336.0
+text = "Level 6"
+icon = ExtResource("7_5jm1u")
+
+[node name="Button8" parent="le_buttons/normal_set_one" unique_id=204040092 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 232.0
+offset_right = 312.0
+offset_bottom = 336.0
+text = "Level 7"
+icon = ExtResource("8_cjlu3")
+
+[node name="Button9" parent="le_buttons/normal_set_one" unique_id=1885402388 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 232.0
+offset_right = 464.0
+offset_bottom = 336.0
+text = "Level 8"
+icon = ExtResource("9_6xg7v")
+
+[node name="Button10" parent="le_buttons/normal_set_one" unique_id=5390415 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 232.0
+offset_right = 616.0
+offset_bottom = 336.0
+text = "Level 9"
+icon = ExtResource("10_g7p1f")
+
+[node name="Button11" parent="le_buttons/normal_set_one" unique_id=1843464333 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 232.0
+offset_right = 768.0
+offset_bottom = 336.0
+text = "Level 10"
+icon = ExtResource("11_hoe5o")
+
+[node name="Button12" parent="le_buttons/normal_set_one" unique_id=1974851915 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 360.0
+offset_right = 160.0
+offset_bottom = 464.0
+text = "Level 11"
+icon = ExtResource("12_q7fwo")
+
+[node name="Button13" parent="le_buttons/normal_set_one" unique_id=1459730704 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 360.0
+offset_right = 312.0
+offset_bottom = 464.0
+text = "Level 12"
+icon = ExtResource("13_oh2ye")
+
+[node name="Button14" parent="le_buttons/normal_set_one" unique_id=122985158 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 360.0
+offset_right = 464.0
+offset_bottom = 464.0
+text = "Level 13"
+icon = ExtResource("14_irode")
+
+[node name="Button15" parent="le_buttons/normal_set_one" unique_id=450543506 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 360.0
+offset_right = 616.0
+offset_bottom = 464.0
+text = "Level 14"
+icon = ExtResource("15_2giy3")
+
+[node name="Button16" parent="le_buttons/normal_set_one" unique_id=1788130969 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 360.0
+offset_right = 768.0
+offset_bottom = 464.0
+text = "Level 15"
+icon = ExtResource("16_c8pwx")
+
+[node name="Button17" parent="le_buttons/normal_set_one" unique_id=914277084 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 488.0
+offset_right = 160.0
+offset_bottom = 592.0
+text = "Level 16"
+
+[node name="Button18" parent="le_buttons/normal_set_one" unique_id=1280685367 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 488.0
+offset_right = 312.0
+offset_bottom = 592.0
+text = "Level 17"
+
+[node name="Button19" parent="le_buttons/normal_set_one" unique_id=1695091305 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 488.0
+offset_right = 464.0
+offset_bottom = 592.0
+text = "Level 18"
+
+[node name="Button20" parent="le_buttons/normal_set_one" unique_id=226604988 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 488.0
+offset_right = 616.0
+offset_bottom = 592.0
+text = "Level 19"
+
+[node name="Button21" parent="le_buttons/normal_set_one" unique_id=1411741164 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 488.0
+offset_right = 768.0
+offset_bottom = 592.0
+text = "Level 20"
+
+[node name="normal_set_two" type="Control" parent="le_buttons" unique_id=1556416146]
+visible = false
+anchors_preset = 0
+offset_right = 800.0
+offset_bottom = 608.0
+
+[node name="Button2" parent="le_buttons/normal_set_two" unique_id=222962816 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 168.0
+offset_right = 160.0
+offset_bottom = 272.0
+text = "Level 21"
+
+[node name="Button3" parent="le_buttons/normal_set_two" unique_id=939917371 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 168.0
+offset_right = 312.0
+offset_bottom = 272.0
+text = "Level 22"
+
+[node name="Button4" parent="le_buttons/normal_set_two" unique_id=267578031 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 168.0
+offset_right = 464.0
+offset_bottom = 272.0
+text = "Level 23"
+
+[node name="Button5" parent="le_buttons/normal_set_two" unique_id=2039700364 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 168.0
+offset_right = 616.0
+offset_bottom = 272.0
+text = "Level 24"
+
+[node name="Button6" parent="le_buttons/normal_set_two" unique_id=1725223536 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 168.0
+offset_right = 768.0
+offset_bottom = 272.0
+text = "Level 25"
+
+[node name="Button7" parent="le_buttons/normal_set_two" unique_id=1654032738 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 360.0
+offset_right = 160.0
+offset_bottom = 464.0
+text = "Level 26"
+
+[node name="Button8" parent="le_buttons/normal_set_two" unique_id=227390219 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 360.0
+offset_right = 312.0
+offset_bottom = 464.0
+text = "Level 27"
+
+[node name="Button9" parent="le_buttons/normal_set_two" unique_id=464394023 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 360.0
+offset_right = 464.0
+offset_bottom = 464.0
+text = "Level 28"
+
+[node name="Button10" parent="le_buttons/normal_set_two" unique_id=1485194477 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 360.0
+offset_right = 616.0
+offset_bottom = 464.0
+text = "Level 29"
+
+[node name="Button11" parent="le_buttons/normal_set_two" unique_id=1775561348 instance=ExtResource("4_b8t80")]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 360.0
+offset_right = 768.0
+offset_bottom = 464.0
+text = "Level 30"
+
+[node name="hard_set_one" type="Control" parent="le_buttons" unique_id=1078446023]
+visible = false
+anchors_preset = 0
+offset_right = 800.0
+offset_bottom = 608.0
+
+[node name="Button2" parent="le_buttons/hard_set_one" unique_id=800250814 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 104.0
+offset_right = 160.0
+offset_bottom = 208.0
+text = "Level 1"
+
+[node name="Button3" parent="le_buttons/hard_set_one" unique_id=2109703153 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 184.0
+offset_top = 104.0
+offset_right = 312.0
+offset_bottom = 208.0
+text = "Level 2"
+
+[node name="Button4" parent="le_buttons/hard_set_one" unique_id=838888552 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 336.0
+offset_top = 104.0
+offset_right = 464.0
+offset_bottom = 208.0
+text = "Level 3"
+
+[node name="Button5" parent="le_buttons/hard_set_one" unique_id=712898786 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 488.0
+offset_top = 104.0
+offset_right = 616.0
+offset_bottom = 208.0
+text = "Level 4"
+
+[node name="Button6" parent="le_buttons/hard_set_one" unique_id=1121680520 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 640.0
+offset_top = 104.0
+offset_right = 768.0
+offset_bottom = 208.0
+text = "Level 5"
+
+[node name="Button7" parent="le_buttons/hard_set_one" unique_id=1491114967 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 232.0
+offset_right = 160.0
+offset_bottom = 336.0
+text = "Level 6"
+
+[node name="Button8" parent="le_buttons/hard_set_one" unique_id=870453632 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 184.0
+offset_top = 232.0
+offset_right = 312.0
+offset_bottom = 336.0
+text = "Level 7"
+
+[node name="Button9" parent="le_buttons/hard_set_one" unique_id=705917881 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 336.0
+offset_top = 232.0
+offset_right = 464.0
+offset_bottom = 336.0
+text = "Level 8"
+
+[node name="Button10" parent="le_buttons/hard_set_one" unique_id=608066520 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 488.0
+offset_top = 232.0
+offset_right = 616.0
+offset_bottom = 336.0
+text = "Level 9"
+
+[node name="Button11" parent="le_buttons/hard_set_one" unique_id=372173621 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 640.0
+offset_top = 232.0
+offset_right = 768.0
+offset_bottom = 336.0
+text = "Level 10"
+
+[node name="Button12" parent="le_buttons/hard_set_one" unique_id=1783511165 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 360.0
+offset_right = 160.0
+offset_bottom = 464.0
+text = "Level 11"
+
+[node name="Button13" parent="le_buttons/hard_set_one" unique_id=82916761 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 184.0
+offset_top = 360.0
+offset_right = 312.0
+offset_bottom = 464.0
+text = "Level 12"
+
+[node name="Button14" parent="le_buttons/hard_set_one" unique_id=1067269517 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 336.0
+offset_top = 360.0
+offset_right = 464.0
+offset_bottom = 464.0
+text = "Level 13"
+
+[node name="Button15" parent="le_buttons/hard_set_one" unique_id=2128718268 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 488.0
+offset_top = 360.0
+offset_right = 616.0
+offset_bottom = 464.0
+text = "Level 14"
+
+[node name="Button16" parent="le_buttons/hard_set_one" unique_id=775578953 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 640.0
+offset_top = 360.0
+offset_right = 768.0
+offset_bottom = 464.0
+text = "Level 15"
+
+[node name="Button17" parent="le_buttons/hard_set_one" unique_id=686683405 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 488.0
+offset_right = 160.0
+offset_bottom = 592.0
+text = "Level 16"
+
+[node name="Button18" parent="le_buttons/hard_set_one" unique_id=181198790 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 184.0
+offset_top = 488.0
+offset_right = 312.0
+offset_bottom = 592.0
+text = "Level 17"
+
+[node name="Button19" parent="le_buttons/hard_set_one" unique_id=2126245983 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 336.0
+offset_top = 488.0
+offset_right = 464.0
+offset_bottom = 592.0
+text = "Level 18"
+
+[node name="Button20" parent="le_buttons/hard_set_one" unique_id=1631131479 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 488.0
+offset_top = 488.0
+offset_right = 616.0
+offset_bottom = 592.0
+text = "Level 19"
+
+[node name="Button21" parent="le_buttons/hard_set_one" unique_id=2027655917 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 640.0
+offset_top = 488.0
+offset_right = 768.0
+offset_bottom = 592.0
+text = "Level 20"
+
+[node name="hard_set_two" type="Control" parent="le_buttons" unique_id=1828512611]
+visible = false
+anchors_preset = 0
+offset_right = 800.0
+offset_bottom = 608.0
+
+[node name="Button2" parent="le_buttons/hard_set_two" unique_id=509539604 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 168.0
+offset_right = 160.0
+offset_bottom = 272.0
+text = "Level 21"
+
+[node name="Button3" parent="le_buttons/hard_set_two" unique_id=1495019090 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 184.0
+offset_top = 168.0
+offset_right = 312.0
+offset_bottom = 272.0
+text = "Level 22"
+
+[node name="Button4" parent="le_buttons/hard_set_two" unique_id=1627866088 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 336.0
+offset_top = 168.0
+offset_right = 464.0
+offset_bottom = 272.0
+text = "Level 23"
+
+[node name="Button5" parent="le_buttons/hard_set_two" unique_id=207793655 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 488.0
+offset_top = 168.0
+offset_right = 616.0
+offset_bottom = 272.0
+text = "Level 24"
+
+[node name="Button6" parent="le_buttons/hard_set_two" unique_id=2036037580 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 640.0
+offset_top = 168.0
+offset_right = 768.0
+offset_bottom = 272.0
+text = "Level 25"
+
+[node name="Button7" parent="le_buttons/hard_set_two" unique_id=550767964 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 360.0
+offset_right = 160.0
+offset_bottom = 464.0
+text = "Level 26"
+
+[node name="Button8" parent="le_buttons/hard_set_two" unique_id=175426313 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 184.0
+offset_top = 360.0
+offset_right = 312.0
+offset_bottom = 464.0
+text = "Level 27"
+
+[node name="Button9" parent="le_buttons/hard_set_two" unique_id=497589397 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 336.0
+offset_top = 360.0
+offset_right = 464.0
+offset_bottom = 464.0
+text = "Level 28"
+
+[node name="Button10" parent="le_buttons/hard_set_two" unique_id=990422367 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 488.0
+offset_top = 360.0
+offset_right = 616.0
+offset_bottom = 464.0
+text = "Level 29"
+
+[node name="Button11" parent="le_buttons/hard_set_two" unique_id=503314859 instance=ExtResource("4_b8t80")]
+self_modulate = Color(1, 0.8646874, 0.85460925, 1)
+layout_mode = 0
+offset_left = 640.0
+offset_top = 360.0
+offset_right = 768.0
+offset_bottom = 464.0
+text = "Level 30"
+
+[node name="selector_normal" type="Button" parent="." unique_id=1380646945]
+layout_mode = 0
+offset_left = 264.0
+offset_top = 32.0
+offset_right = 355.0
+offset_bottom = 87.0
+theme = ExtResource("2_yk0gq")
+theme_override_fonts/font = ExtResource("18_yehwe")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_27k08")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ci6k1")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ceoqq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_tjrsu")
+text = "Normal"
+
+[node name="selector_hard" type="Button" parent="." unique_id=1218304837]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 32.0
+offset_right = 531.0
+offset_bottom = 87.0
+theme = ExtResource("2_yk0gq")
+theme_override_fonts/font = ExtResource("18_yehwe")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxTexture_27k08")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ci6k1")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ceoqq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_tjrsu")
+disabled = true
+text = "Hard"
+
+[node name="tab_one" type="Button" parent="." unique_id=1215943504]
+layout_mode = 0
+offset_left = 560.0
+offset_top = 32.0
+offset_right = 616.0
+offset_bottom = 88.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_n6tkx")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_n6tkx")
+theme_override_styles/hover = SubResource("StyleBoxTexture_n6tkx")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_almye")
+disabled = true
+icon = SubResource("AtlasTexture_fx8xc")
+expand_icon = true
+
+[node name="tab_two" type="Button" parent="." unique_id=801512195]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 32.0
+offset_right = 696.0
+offset_bottom = 88.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_n6tkx")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_n6tkx")
+theme_override_styles/hover = SubResource("StyleBoxTexture_n6tkx")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_almye")
+icon = SubResource("AtlasTexture_xkew5")
+expand_icon = true

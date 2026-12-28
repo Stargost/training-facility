@@ -39,10 +39,20 @@ position = Vector2(784, 480)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1994251467]
 
-[node name="level_transition_trigger" parent="." unique_id=1840140373 instance=ExtResource("6_l333o")]
+[node name="level_transition_trigger" parent="." unique_id=1840140373 node_paths=PackedStringArray("screen_tinter") instance=ExtResource("6_l333o")]
 position = Vector2(816, 480)
 scale = Vector2(1, 4)
 level_name = "congrats"
+check_validity = true
+screen_tinter = NodePath("ColorRect")
+
+[node name="ColorRect" type="ColorRect" parent="level_transition_trigger" unique_id=1407122448]
+z_index = 10
+offset_left = -816.0
+offset_top = -120.0
+offset_right = -16.0
+offset_bottom = 32.0
+color = Color(0, 0, 0, 0)
 
 [node name="card_pickup" parent="." unique_id=332134717 instance=ExtResource("8_1582r")]
 position = Vector2(72, 48)

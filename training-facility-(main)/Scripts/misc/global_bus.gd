@@ -32,12 +32,13 @@ var game_won_on_hard: bool = false
 var post_reset_deaths: int = 0 # Deaths overall
 var total_deaths: int = 0 # Deaths on this run
 var was_game_saved: bool = false
+var total_time: float = 0.0
+var is_valid_run: bool = true
 
+# ------------------------------------------------------
 
 var level_list: Dictionary = {}
 var begin_up_timer: bool = false
-# Only counts current playthrough.
-var total_time: float = 0.0
 
 func _ready() -> void:
 	scan_levels()
@@ -132,14 +133,18 @@ func save_savefile():
 	var save_path = "user://save_file.cfg"
 	
 	# Structure: set_value("section", "key", value)
+	
 	# GENERAL
 	save_file.set_value("general", "last_level", last_level)
 	save_file.set_value("general", "game_won", game_won)
 	save_file.set_value("general", "game_won_on_hard", game_won_on_hard)
+	
 	# STATS
 	save_file.set_value("stats", "post_reset_deaths", post_reset_deaths)
 	save_file.set_value("stats", "total_deaths", total_deaths)
 	save_file.set_value("stats", "was_game_saved", was_game_saved)
+	save_file.set_value("stats", "total_time", total_time)
+	save_file.set_value("stats", "is_valid_run", is_valid_run)
 	
 	save_file.save(save_path)
 
@@ -175,15 +180,17 @@ func load_savefile():
 	if err != OK:
 		return
 	
-	# General
+	# GENERAL
 	last_level = save_file.get_value("general", "last_level", "null")
 	game_won = save_file.get_value("general", "game_won", false)
 	game_won_on_hard = save_file.get_value("general", "game_won_on_hard", false)
 	
-	# Stats
+	# STATS
 	post_reset_deaths = save_file.get_value("stats", "post_reset_deaths", 0)
 	total_deaths = save_file.get_value("stats", "total_deaths", 0)
 	was_game_saved = save_file.get_value("stats", "was_game_saved", false)
+	total_time = save_file.get_value("stats", "total_time", 0.0)
+	is_valid_run = save_file.get_value("stats", "is_valid_run", true)
 
 func wipe_config_data(confirm: bool = false):
 	if confirm == true:

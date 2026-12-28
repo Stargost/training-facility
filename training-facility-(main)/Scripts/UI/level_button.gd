@@ -1,22 +1,9 @@
 extends Button
 
-## The position in the grid.
-##
-## Reference parent node for more info.
-@export var position_on_grid: Vector2i = Vector2i(0, 0)
+## This must be a valid filepath. Otherwise we will crash.
+@export var level_to_go: String = ""
 
-## The image to be displayed.
-##
-## Must be a project filepath ("res://Sprites/LOREM_IPSUM")
-##
-## Minimum dimensions will be set for this.
-@export var image_to_display: String = "res://Sprites/block_Basic.png"
-
-## The text that will be displayed
-@export var text_to_display: String = ""
-
-func _ready():
-	if text_to_display != "":
-		text = text_to_display
-	var icon_to_display = load(image_to_display)
-	icon = icon_to_display
+func _on_pressed() -> void:
+	if self.visible:
+		GlobalBus.is_valid_run = false
+		get_tree().change_scene_to_file(level_to_go)
