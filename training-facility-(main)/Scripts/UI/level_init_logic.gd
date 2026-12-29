@@ -62,7 +62,8 @@ func take_screenshot():
 	var limiter: int = 0
 	
 	var path: String = "res://Sprites/level_screenshots/"
-	var name2: String = "level_"
+	#var name2: String = "level_"
+	var name2: String = "level_h"
 	var number: int = 1
 	var extension: String = ".png"
 	var full_path = path + name2 + str(number) + extension

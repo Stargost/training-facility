@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://2kureott15wb"]
 
+[ext_resource type="Script" uid="uid://dutyila0vvic" path="res://Scripts/UI/level_selector.gd" id="1_bgbdv"]
 [ext_resource type="Texture2D" uid="uid://by0jrg8844fjk" path="res://Sprites/level_screenshots/level_1.png" id="2_fx8xc"]
 [ext_resource type="Theme" uid="uid://cg11vqkqgh7yv" path="res://misc/settings_theme.tres" id="2_yk0gq"]
 [ext_resource type="Texture2D" uid="uid://dyt8mxutsmhfu" path="res://Sprites/menu_9s_b.png" id="3_b8t80"]
@@ -18,8 +19,53 @@
 [ext_resource type="Texture2D" uid="uid://dlvtdw8c1l1hd" path="res://Sprites/level_screenshots/level_13.png" id="14_irode"]
 [ext_resource type="Texture2D" uid="uid://dry27j8c3cof7" path="res://Sprites/level_screenshots/level_14.png" id="15_2giy3"]
 [ext_resource type="Texture2D" uid="uid://clo7ss4jjuxwn" path="res://Sprites/level_screenshots/level_15.png" id="16_c8pwx"]
+[ext_resource type="Texture2D" uid="uid://ctpk1pfckxw0y" path="res://Sprites/level_screenshots/level_16.png" id="17_6xg7v"]
+[ext_resource type="Texture2D" uid="uid://0ba4ht5dma1e" path="res://Sprites/level_screenshots/level_17.png" id="18_g7p1f"]
 [ext_resource type="FontFile" uid="uid://c5fg0ady1rbd" path="res://misc/VCR_OSD_MONO_1.001.ttf" id="18_yehwe"]
+[ext_resource type="Texture2D" uid="uid://c2uiynb482cun" path="res://Sprites/level_screenshots/level_18.png" id="19_hoe5o"]
 [ext_resource type="Texture2D" uid="uid://xjdgv0djs5xv" path="res://Sprites/glyph_sheet.png" id="19_xkew5"]
+[ext_resource type="Texture2D" uid="uid://cs4nqfjxdtwna" path="res://Sprites/level_screenshots/level_19.png" id="20_q7fwo"]
+[ext_resource type="Texture2D" uid="uid://m0tl6kaxc4ma" path="res://Sprites/level_screenshots/level_20.png" id="21_oh2ye"]
+[ext_resource type="Texture2D" uid="uid://c0mmrojktnfr" path="res://Sprites/level_screenshots/level_21.png" id="22_y33gw"]
+[ext_resource type="Texture2D" uid="uid://coke1xhcjn8qq" path="res://Sprites/level_screenshots/level_22.png" id="23_pmjqd"]
+[ext_resource type="Texture2D" uid="uid://dqg6w74wmee6j" path="res://Sprites/level_screenshots/level_23.png" id="24_ugn7h"]
+[ext_resource type="Texture2D" uid="uid://4nbdtbjawhh1" path="res://Sprites/level_screenshots/level_24.png" id="25_x6fa7"]
+[ext_resource type="Texture2D" uid="uid://cokj3c7ex0ki2" path="res://Sprites/level_screenshots/level_25.png" id="26_akebe"]
+[ext_resource type="Texture2D" uid="uid://di6iq3mqwq8yy" path="res://Sprites/level_screenshots/level_26.png" id="27_1a04e"]
+[ext_resource type="Texture2D" uid="uid://if68f0g3em17" path="res://Sprites/level_screenshots/level_27.png" id="28_6gd37"]
+[ext_resource type="Texture2D" uid="uid://cy6dfxn3iooxh" path="res://Sprites/level_screenshots/level_28.png" id="29_y78id"]
+[ext_resource type="Texture2D" uid="uid://dbhuekmferg6f" path="res://Sprites/level_screenshots/level_29.png" id="30_8asv5"]
+[ext_resource type="Texture2D" uid="uid://bwjl437c5hs8g" path="res://Sprites/level_screenshots/level_30.png" id="31_1ejnn"]
+[ext_resource type="Texture2D" uid="uid://dxbcfjqcjyfcw" path="res://Sprites/level_screenshots/level_h1.png" id="32_d45at"]
+[ext_resource type="Texture2D" uid="uid://sigmkarqkmyx" path="res://Sprites/level_screenshots/level_h2.png" id="33_bgbdv"]
+[ext_resource type="Texture2D" uid="uid://dvxsb3iua4wff" path="res://Sprites/level_screenshots/level_h3.png" id="34_43vsb"]
+[ext_resource type="Texture2D" uid="uid://scybo1fadvk1" path="res://Sprites/level_screenshots/level_h4.png" id="35_ln00p"]
+[ext_resource type="Texture2D" uid="uid://dgtj187lpyt0g" path="res://Sprites/level_screenshots/level_h5.png" id="36_qw0tq"]
+[ext_resource type="Texture2D" uid="uid://2j3e5cknwkfn" path="res://Sprites/level_screenshots/level_h6.png" id="37_eor86"]
+[ext_resource type="Texture2D" uid="uid://bvnm6uf8rje43" path="res://Sprites/level_screenshots/level_h7.png" id="38_mfaav"]
+[ext_resource type="Texture2D" uid="uid://byhqmogwd1slj" path="res://Sprites/level_screenshots/level_h8.png" id="39_xcigi"]
+[ext_resource type="Texture2D" uid="uid://drediuhlq6hf6" path="res://Sprites/level_screenshots/level_h9.png" id="40_32ql1"]
+[ext_resource type="Texture2D" uid="uid://cdar4v5fpld37" path="res://Sprites/level_screenshots/level_h10.png" id="41_v1k2s"]
+[ext_resource type="Texture2D" uid="uid://xi0ejno1uxsj" path="res://Sprites/level_screenshots/level_h11.png" id="42_853ne"]
+[ext_resource type="Texture2D" uid="uid://iqf2pmttce46" path="res://Sprites/level_screenshots/level_h12.png" id="43_jfv65"]
+[ext_resource type="Texture2D" uid="uid://cl0ppoekbnmuo" path="res://Sprites/level_screenshots/level_h13.png" id="44_dxbg2"]
+[ext_resource type="Texture2D" uid="uid://c8o8luc11vpb8" path="res://Sprites/level_screenshots/level_h14.png" id="45_kqqfk"]
+[ext_resource type="Texture2D" uid="uid://b0yhfifojh2g2" path="res://Sprites/level_screenshots/level_h15.png" id="46_0re0n"]
+[ext_resource type="Texture2D" uid="uid://dw4ko5rq84d04" path="res://Sprites/level_screenshots/level_h16.png" id="47_asn1l"]
+[ext_resource type="Texture2D" uid="uid://dn5saavq0lwq5" path="res://Sprites/level_screenshots/level_h17.png" id="48_cxv5p"]
+[ext_resource type="Texture2D" uid="uid://blc5j1uc8q5e6" path="res://Sprites/level_screenshots/level_h18.png" id="49_55ik6"]
+[ext_resource type="Texture2D" uid="uid://bqtub3wo1swsl" path="res://Sprites/level_screenshots/level_h19.png" id="50_x1yy3"]
+[ext_resource type="Texture2D" uid="uid://cq34jjwy6ki3h" path="res://Sprites/level_screenshots/level_h20.png" id="51_2yt01"]
+[ext_resource type="Texture2D" uid="uid://dwj1e8il4yh54" path="res://Sprites/level_screenshots/level_h21.png" id="52_mycau"]
+[ext_resource type="Texture2D" uid="uid://ca4orw7uh5gmp" path="res://Sprites/level_screenshots/level_h22.png" id="53_s32jf"]
+[ext_resource type="Texture2D" uid="uid://8miyeafvej2x" path="res://Sprites/level_screenshots/level_h23.png" id="54_3vgld"]
+[ext_resource type="Texture2D" uid="uid://b7l051e6mehnf" path="res://Sprites/level_screenshots/level_h24.png" id="55_co8w5"]
+[ext_resource type="Texture2D" uid="uid://pqj4vcolvhuj" path="res://Sprites/level_screenshots/level_h25.png" id="56_0qok7"]
+[ext_resource type="Texture2D" uid="uid://dgbkdey0lu0px" path="res://Sprites/level_screenshots/level_h26.png" id="57_8rna8"]
+[ext_resource type="Texture2D" uid="uid://d17oar53m2rq5" path="res://Sprites/level_screenshots/level_h27.png" id="58_1qwwd"]
+[ext_resource type="Texture2D" uid="uid://ck14arq8fguyk" path="res://Sprites/level_screenshots/level_h28.png" id="59_6cn70"]
+[ext_resource type="Texture2D" uid="uid://yu2uple8anal" path="res://Sprites/level_screenshots/level_h29.png" id="60_bslhs"]
+[ext_resource type="Texture2D" uid="uid://csn2h4vacyasv" path="res://Sprites/level_screenshots/level_h30.png" id="61_0sbjr"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_27k08"]
 texture = ExtResource("3_b8t80")
@@ -80,6 +126,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_bgbdv")
 
 [node name="le_buttons" type="Control" parent="." unique_id=840384474]
 anchors_preset = 0
@@ -233,6 +280,7 @@ offset_top = 488.0
 offset_right = 160.0
 offset_bottom = 592.0
 text = "Level 16"
+icon = ExtResource("17_6xg7v")
 
 [node name="Button18" parent="le_buttons/normal_set_one" unique_id=1280685367 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -241,6 +289,7 @@ offset_top = 488.0
 offset_right = 312.0
 offset_bottom = 592.0
 text = "Level 17"
+icon = ExtResource("18_g7p1f")
 
 [node name="Button19" parent="le_buttons/normal_set_one" unique_id=1695091305 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -249,6 +298,7 @@ offset_top = 488.0
 offset_right = 464.0
 offset_bottom = 592.0
 text = "Level 18"
+icon = ExtResource("19_hoe5o")
 
 [node name="Button20" parent="le_buttons/normal_set_one" unique_id=226604988 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -257,6 +307,7 @@ offset_top = 488.0
 offset_right = 616.0
 offset_bottom = 592.0
 text = "Level 19"
+icon = ExtResource("20_q7fwo")
 
 [node name="Button21" parent="le_buttons/normal_set_one" unique_id=1411741164 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -265,6 +316,7 @@ offset_top = 488.0
 offset_right = 768.0
 offset_bottom = 592.0
 text = "Level 20"
+icon = ExtResource("21_oh2ye")
 
 [node name="normal_set_two" type="Control" parent="le_buttons" unique_id=1556416146]
 visible = false
@@ -279,6 +331,7 @@ offset_top = 168.0
 offset_right = 160.0
 offset_bottom = 272.0
 text = "Level 21"
+icon = ExtResource("22_y33gw")
 
 [node name="Button3" parent="le_buttons/normal_set_two" unique_id=939917371 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -287,6 +340,7 @@ offset_top = 168.0
 offset_right = 312.0
 offset_bottom = 272.0
 text = "Level 22"
+icon = ExtResource("23_pmjqd")
 
 [node name="Button4" parent="le_buttons/normal_set_two" unique_id=267578031 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -295,6 +349,7 @@ offset_top = 168.0
 offset_right = 464.0
 offset_bottom = 272.0
 text = "Level 23"
+icon = ExtResource("24_ugn7h")
 
 [node name="Button5" parent="le_buttons/normal_set_two" unique_id=2039700364 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -303,6 +358,7 @@ offset_top = 168.0
 offset_right = 616.0
 offset_bottom = 272.0
 text = "Level 24"
+icon = ExtResource("25_x6fa7")
 
 [node name="Button6" parent="le_buttons/normal_set_two" unique_id=1725223536 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -311,6 +367,7 @@ offset_top = 168.0
 offset_right = 768.0
 offset_bottom = 272.0
 text = "Level 25"
+icon = ExtResource("26_akebe")
 
 [node name="Button7" parent="le_buttons/normal_set_two" unique_id=1654032738 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -319,6 +376,7 @@ offset_top = 360.0
 offset_right = 160.0
 offset_bottom = 464.0
 text = "Level 26"
+icon = ExtResource("27_1a04e")
 
 [node name="Button8" parent="le_buttons/normal_set_two" unique_id=227390219 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -327,6 +385,7 @@ offset_top = 360.0
 offset_right = 312.0
 offset_bottom = 464.0
 text = "Level 27"
+icon = ExtResource("28_6gd37")
 
 [node name="Button9" parent="le_buttons/normal_set_two" unique_id=464394023 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -335,6 +394,7 @@ offset_top = 360.0
 offset_right = 464.0
 offset_bottom = 464.0
 text = "Level 28"
+icon = ExtResource("29_y78id")
 
 [node name="Button10" parent="le_buttons/normal_set_two" unique_id=1485194477 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -343,6 +403,7 @@ offset_top = 360.0
 offset_right = 616.0
 offset_bottom = 464.0
 text = "Level 29"
+icon = ExtResource("30_8asv5")
 
 [node name="Button11" parent="le_buttons/normal_set_two" unique_id=1775561348 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -351,6 +412,7 @@ offset_top = 360.0
 offset_right = 768.0
 offset_bottom = 464.0
 text = "Level 30"
+icon = ExtResource("31_1ejnn")
 
 [node name="hard_set_one" type="Control" parent="le_buttons" unique_id=1078446023]
 visible = false
@@ -366,6 +428,7 @@ offset_top = 104.0
 offset_right = 160.0
 offset_bottom = 208.0
 text = "Level 1"
+icon = ExtResource("32_d45at")
 
 [node name="Button3" parent="le_buttons/hard_set_one" unique_id=2109703153 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -375,6 +438,7 @@ offset_top = 104.0
 offset_right = 312.0
 offset_bottom = 208.0
 text = "Level 2"
+icon = ExtResource("33_bgbdv")
 
 [node name="Button4" parent="le_buttons/hard_set_one" unique_id=838888552 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -384,6 +448,7 @@ offset_top = 104.0
 offset_right = 464.0
 offset_bottom = 208.0
 text = "Level 3"
+icon = ExtResource("34_43vsb")
 
 [node name="Button5" parent="le_buttons/hard_set_one" unique_id=712898786 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -393,6 +458,7 @@ offset_top = 104.0
 offset_right = 616.0
 offset_bottom = 208.0
 text = "Level 4"
+icon = ExtResource("35_ln00p")
 
 [node name="Button6" parent="le_buttons/hard_set_one" unique_id=1121680520 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -402,6 +468,7 @@ offset_top = 104.0
 offset_right = 768.0
 offset_bottom = 208.0
 text = "Level 5"
+icon = ExtResource("36_qw0tq")
 
 [node name="Button7" parent="le_buttons/hard_set_one" unique_id=1491114967 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -411,6 +478,7 @@ offset_top = 232.0
 offset_right = 160.0
 offset_bottom = 336.0
 text = "Level 6"
+icon = ExtResource("37_eor86")
 
 [node name="Button8" parent="le_buttons/hard_set_one" unique_id=870453632 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -420,6 +488,7 @@ offset_top = 232.0
 offset_right = 312.0
 offset_bottom = 336.0
 text = "Level 7"
+icon = ExtResource("38_mfaav")
 
 [node name="Button9" parent="le_buttons/hard_set_one" unique_id=705917881 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -429,6 +498,7 @@ offset_top = 232.0
 offset_right = 464.0
 offset_bottom = 336.0
 text = "Level 8"
+icon = ExtResource("39_xcigi")
 
 [node name="Button10" parent="le_buttons/hard_set_one" unique_id=608066520 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -438,6 +508,7 @@ offset_top = 232.0
 offset_right = 616.0
 offset_bottom = 336.0
 text = "Level 9"
+icon = ExtResource("40_32ql1")
 
 [node name="Button11" parent="le_buttons/hard_set_one" unique_id=372173621 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -447,6 +518,7 @@ offset_top = 232.0
 offset_right = 768.0
 offset_bottom = 336.0
 text = "Level 10"
+icon = ExtResource("41_v1k2s")
 
 [node name="Button12" parent="le_buttons/hard_set_one" unique_id=1783511165 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -456,6 +528,7 @@ offset_top = 360.0
 offset_right = 160.0
 offset_bottom = 464.0
 text = "Level 11"
+icon = ExtResource("42_853ne")
 
 [node name="Button13" parent="le_buttons/hard_set_one" unique_id=82916761 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -465,6 +538,7 @@ offset_top = 360.0
 offset_right = 312.0
 offset_bottom = 464.0
 text = "Level 12"
+icon = ExtResource("43_jfv65")
 
 [node name="Button14" parent="le_buttons/hard_set_one" unique_id=1067269517 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -474,6 +548,7 @@ offset_top = 360.0
 offset_right = 464.0
 offset_bottom = 464.0
 text = "Level 13"
+icon = ExtResource("44_dxbg2")
 
 [node name="Button15" parent="le_buttons/hard_set_one" unique_id=2128718268 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -483,6 +558,7 @@ offset_top = 360.0
 offset_right = 616.0
 offset_bottom = 464.0
 text = "Level 14"
+icon = ExtResource("45_kqqfk")
 
 [node name="Button16" parent="le_buttons/hard_set_one" unique_id=775578953 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -492,6 +568,7 @@ offset_top = 360.0
 offset_right = 768.0
 offset_bottom = 464.0
 text = "Level 15"
+icon = ExtResource("46_0re0n")
 
 [node name="Button17" parent="le_buttons/hard_set_one" unique_id=686683405 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -501,6 +578,7 @@ offset_top = 488.0
 offset_right = 160.0
 offset_bottom = 592.0
 text = "Level 16"
+icon = ExtResource("47_asn1l")
 
 [node name="Button18" parent="le_buttons/hard_set_one" unique_id=181198790 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -510,6 +588,7 @@ offset_top = 488.0
 offset_right = 312.0
 offset_bottom = 592.0
 text = "Level 17"
+icon = ExtResource("48_cxv5p")
 
 [node name="Button19" parent="le_buttons/hard_set_one" unique_id=2126245983 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -519,6 +598,7 @@ offset_top = 488.0
 offset_right = 464.0
 offset_bottom = 592.0
 text = "Level 18"
+icon = ExtResource("49_55ik6")
 
 [node name="Button20" parent="le_buttons/hard_set_one" unique_id=1631131479 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -528,6 +608,7 @@ offset_top = 488.0
 offset_right = 616.0
 offset_bottom = 592.0
 text = "Level 19"
+icon = ExtResource("50_x1yy3")
 
 [node name="Button21" parent="le_buttons/hard_set_one" unique_id=2027655917 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -537,6 +618,7 @@ offset_top = 488.0
 offset_right = 768.0
 offset_bottom = 592.0
 text = "Level 20"
+icon = ExtResource("51_2yt01")
 
 [node name="hard_set_two" type="Control" parent="le_buttons" unique_id=1828512611]
 visible = false
@@ -552,6 +634,7 @@ offset_top = 168.0
 offset_right = 160.0
 offset_bottom = 272.0
 text = "Level 21"
+icon = ExtResource("52_mycau")
 
 [node name="Button3" parent="le_buttons/hard_set_two" unique_id=1495019090 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -561,6 +644,7 @@ offset_top = 168.0
 offset_right = 312.0
 offset_bottom = 272.0
 text = "Level 22"
+icon = ExtResource("53_s32jf")
 
 [node name="Button4" parent="le_buttons/hard_set_two" unique_id=1627866088 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -570,6 +654,7 @@ offset_top = 168.0
 offset_right = 464.0
 offset_bottom = 272.0
 text = "Level 23"
+icon = ExtResource("54_3vgld")
 
 [node name="Button5" parent="le_buttons/hard_set_two" unique_id=207793655 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -579,6 +664,7 @@ offset_top = 168.0
 offset_right = 616.0
 offset_bottom = 272.0
 text = "Level 24"
+icon = ExtResource("55_co8w5")
 
 [node name="Button6" parent="le_buttons/hard_set_two" unique_id=2036037580 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -588,6 +674,7 @@ offset_top = 168.0
 offset_right = 768.0
 offset_bottom = 272.0
 text = "Level 25"
+icon = ExtResource("56_0qok7")
 
 [node name="Button7" parent="le_buttons/hard_set_two" unique_id=550767964 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -597,6 +684,7 @@ offset_top = 360.0
 offset_right = 160.0
 offset_bottom = 464.0
 text = "Level 26"
+icon = ExtResource("57_8rna8")
 
 [node name="Button8" parent="le_buttons/hard_set_two" unique_id=175426313 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -606,6 +694,7 @@ offset_top = 360.0
 offset_right = 312.0
 offset_bottom = 464.0
 text = "Level 27"
+icon = ExtResource("58_1qwwd")
 
 [node name="Button9" parent="le_buttons/hard_set_two" unique_id=497589397 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -615,6 +704,7 @@ offset_top = 360.0
 offset_right = 464.0
 offset_bottom = 464.0
 text = "Level 28"
+icon = ExtResource("59_6cn70")
 
 [node name="Button10" parent="le_buttons/hard_set_two" unique_id=990422367 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -624,6 +714,7 @@ offset_top = 360.0
 offset_right = 616.0
 offset_bottom = 464.0
 text = "Level 29"
+icon = ExtResource("60_bslhs")
 
 [node name="Button11" parent="le_buttons/hard_set_two" unique_id=503314859 instance=ExtResource("4_b8t80")]
 self_modulate = Color(1, 0.8646874, 0.85460925, 1)
@@ -633,6 +724,7 @@ offset_top = 360.0
 offset_right = 768.0
 offset_bottom = 464.0
 text = "Level 30"
+icon = ExtResource("61_0sbjr")
 
 [node name="selector_normal" type="Button" parent="." unique_id=1380646945]
 layout_mode = 0
@@ -691,3 +783,8 @@ theme_override_styles/hover = SubResource("StyleBoxTexture_n6tkx")
 theme_override_styles/disabled = SubResource("StyleBoxTexture_almye")
 icon = SubResource("AtlasTexture_xkew5")
 expand_icon = true
+
+[connection signal="toggled" from="selector_normal" to="." method="_on_selector_normal_toggled"]
+[connection signal="toggled" from="selector_hard" to="." method="_on_selector_hard_toggled"]
+[connection signal="toggled" from="tab_one" to="." method="_on_tab_one_toggled"]
+[connection signal="toggled" from="tab_two" to="." method="_on_tab_two_toggled"]
