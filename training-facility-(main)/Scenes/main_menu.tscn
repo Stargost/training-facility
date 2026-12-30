@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://dt2xp8sp7km70" path="res://Sprites/return.png" id="7_trj04"]
 [ext_resource type="Texture2D" uid="uid://hmic8asmd3hm" path="res://Sprites/credits.png" id="9_16hvj"]
 [ext_resource type="PackedScene" uid="uid://cw1yedrxmrkk6" path="res://Scenes/level_select.tscn" id="10_16hvj"]
+[ext_resource type="PackedScene" uid="uid://2kureott15wb" path="res://Scenes/level_selector.tscn" id="13_5egv6"]
 
 [node name="main_menu" type="Node2D" unique_id=147511246]
 script = ExtResource("1_1ehe0")
@@ -107,6 +108,13 @@ offset_left = 264.0
 offset_top = 136.0
 offset_right = 264.0
 offset_bottom = 136.0
+
+[node name="level_selector" parent="." unique_id=925973371 instance=ExtResource("13_5egv6")]
+visible = false
+
+[node name="Button" type="Button" parent="." unique_id=946981837]
+offset_right = 8.0
+offset_bottom = 8.0
 
 [connection signal="pressed" from="play_button" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="settings_button" to="." method="_on_settings_button_pressed"]
