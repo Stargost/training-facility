@@ -1,9 +1,9 @@
 extends Control
 
-@onready var nine_slicy = $NinePatchRect
-@onready var button_new_game = $HBoxContainer/new_game
-@onready var button_load_game = $HBoxContainer/load_game
-@onready var button_difficulty_select = $OptionButton
+@onready var nine_slicy := $NinePatchRect
+@onready var button_new_game := $HBoxContainer/new_game
+@onready var button_load_game := $HBoxContainer/load_game
+@onready var button_difficulty_select := $OptionButton
 
 var shaderino = preload("res://misc/shader_hologram_preset_c.tres")
 var difficulty_selected: int
@@ -23,6 +23,13 @@ func _on_visibility_changed() -> void:
 	
 	if str(temp) == "false" or GlobalBus.last_level == "null":
 		button_load_game.disabled = true
+	
+	if GlobalBus.language_selected == "es":
+		nine_slicy.size.x = 296
+		button_difficulty_select.position.x = 100
+	else:
+		nine_slicy.size.x = 264
+		button_difficulty_select.position.x = 80
 
 func _on_new_game_pressed() -> void:
 	GlobalBus.post_reset_deaths = 0

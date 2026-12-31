@@ -13,6 +13,29 @@
 [ext_resource type="Texture2D" uid="uid://hmic8asmd3hm" path="res://Sprites/credits.png" id="9_16hvj"]
 [ext_resource type="PackedScene" uid="uid://cw1yedrxmrkk6" path="res://Scenes/level_select.tscn" id="10_16hvj"]
 [ext_resource type="PackedScene" uid="uid://2kureott15wb" path="res://Scenes/level_selector.tscn" id="13_5egv6"]
+[ext_resource type="Shader" uid="uid://xxjwmgxpbqa" path="res://misc/hologram.gdshader" id="14_8dnnj"]
+[ext_resource type="Texture2D" uid="uid://xjdgv0djs5xv" path="res://Sprites/glyph_sheet.png" id="15_m3bi6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fscj1"]
+shader = ExtResource("14_8dnnj")
+shader_parameter/lines = 100
+shader_parameter/color1 = Color(8.4228816e-07, 0.3110666, 0.41150615, 1)
+shader_parameter/color2 = Color(4.4761597e-05, 0.14823294, 0.48916048, 1)
+shader_parameter/speed = 0.0999999977648
+shader_parameter/alpha = 0.749999983236
+shader_parameter/noise_amount = 0.0999999977648
+shader_parameter/effect_factor = 0.3999999910592
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5egv6"]
+texture = ExtResource("6_opfnp")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_17fpj"]
+atlas = ExtResource("15_m3bi6")
+region = Rect2(160, 96, 32, 32)
 
 [node name="main_menu" type="Node2D" unique_id=147511246]
 script = ExtResource("1_1ehe0")
@@ -64,16 +87,6 @@ fit_content = true
 scroll_active = false
 horizontal_alignment = 1
 
-[node name="return_button" type="Button" parent="." unique_id=404613457]
-visible = false
-material = ExtResource("3_vr1f0")
-offset_right = 128.0
-offset_bottom = 128.0
-scale = Vector2(0.6, 0.6)
-disabled = true
-icon = ExtResource("7_trj04")
-flat = true
-
 [node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=1984088281]
 visible = false
 material = ExtResource("3_vr1f0")
@@ -111,12 +124,35 @@ offset_bottom = 136.0
 
 [node name="level_selector" parent="." unique_id=925973371 instance=ExtResource("13_5egv6")]
 visible = false
+mouse_behavior_recursive = 2
 
-[node name="Button" type="Button" parent="." unique_id=946981837]
-offset_right = 8.0
-offset_bottom = 8.0
+[node name="return_button" type="Button" parent="." unique_id=404613457]
+process_priority = -1
+visible = false
+material = ExtResource("3_vr1f0")
+offset_right = 136.0
+offset_bottom = 136.0
+scale = Vector2(0.6, 0.6)
+disabled = true
+icon = ExtResource("7_trj04")
+flat = true
+
+[node name="level_selector_button" type="Button" parent="." unique_id=946981837]
+visible = false
+material = SubResource("ShaderMaterial_fscj1")
+offset_left = 600.0
+offset_top = 192.0
+offset_right = 648.0
+offset_bottom = 240.0
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_5egv6")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_5egv6")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5egv6")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_5egv6")
+icon = SubResource("AtlasTexture_17fpj")
 
 [connection signal="pressed" from="play_button" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="settings_button" to="." method="_on_settings_button_pressed"]
-[connection signal="pressed" from="return_button" to="." method="_on_return_button_pressed"]
 [connection signal="pressed" from="credits_button" to="." method="_on_credits_button_pressed"]
+[connection signal="pressed" from="return_button" to="." method="_on_return_button_pressed"]
+[connection signal="pressed" from="level_selector_button" to="." method="_on_level_selector_button_pressed"]

@@ -126,17 +126,20 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 1
 script = ExtResource("1_bgbdv")
 
 [node name="le_buttons" type="Control" parent="." unique_id=840384474]
 anchors_preset = 0
 offset_right = 800.0
 offset_bottom = 608.0
+mouse_filter = 1
 
 [node name="normal_set_one" type="Control" parent="le_buttons" unique_id=1629344408]
 anchors_preset = 0
 offset_right = 800.0
 offset_bottom = 608.0
+mouse_filter = 1
 
 [node name="Button2" parent="le_buttons/normal_set_one" unique_id=889860775 instance=ExtResource("4_b8t80")]
 layout_mode = 0
@@ -144,7 +147,7 @@ offset_left = 32.0
 offset_top = 104.0
 offset_right = 160.0
 offset_bottom = 208.0
-text = "Level 1"
+text = "UI_LS2_LVL_TXT"
 icon = ExtResource("2_fx8xc")
 level_to_go = "res://Scenes/Levels/level_1.tscn"
 
@@ -808,6 +811,7 @@ offset_left = 440.0
 offset_top = 32.0
 offset_right = 531.0
 offset_bottom = 87.0
+tooltip_text = "UI_LS2_DIFF_HARD_TXT"
 theme = ExtResource("2_yk0gq")
 theme_override_fonts/font = ExtResource("18_yehwe")
 theme_override_font_sizes/font_size = 18
@@ -815,7 +819,8 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_27k08")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_ci6k1")
 theme_override_styles/hover = SubResource("StyleBoxTexture_ceoqq")
 theme_override_styles/disabled = SubResource("StyleBoxTexture_tjrsu")
-text = "Hard"
+disabled = true
+text = "MISC_HARD_TXT"
 
 [node name="tab_one" type="Button" parent="." unique_id=1215943504]
 layout_mode = 0
@@ -844,6 +849,7 @@ theme_override_styles/disabled = SubResource("StyleBoxTexture_almye")
 icon = SubResource("AtlasTexture_xkew5")
 expand_icon = true
 
+[connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]
 [connection signal="pressed" from="selector_normal" to="." method="_on_selector_normal_pressed"]
 [connection signal="pressed" from="selector_hard" to="." method="_on_selector_hard_pressed"]
 [connection signal="pressed" from="tab_one" to="." method="_on_tab_one_pressed"]

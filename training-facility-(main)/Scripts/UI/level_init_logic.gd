@@ -44,6 +44,8 @@ func _input(event: InputEvent) -> void:
 				i.process_mode = Node.PROCESS_MODE_DISABLED # Functionally the same as pausing the scene
 			pause_menu = pause_menu_scene.instantiate()
 			pause_menu.position = target_res / 2
+			if target_res != Vector2(544, 416):
+				pause_menu.scale *= 1.5
 			add_child(pause_menu)
 		else:
 			is_paused = false

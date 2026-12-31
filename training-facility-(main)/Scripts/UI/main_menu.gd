@@ -4,15 +4,20 @@ var settings = preload("res://Scenes/settings.tscn")
 var ui_settings
 var ui_credits: bool = false
 var ui_level_submenu: bool = false
-@onready var return_button = $return_button
-@onready var bg = $NinePatchRect
-@onready var credits = $RichTextLabel
-@onready var settings_button = $settings_button
-@onready var play_button = $play_button
-@onready var credits_button = $credits_button
-@onready var game_version = $version_text
-@onready var level_submenu = $level_select
-@onready var logo = $logo
+var ui_level_selector: bool = false
+
+@onready var return_button := $return_button
+@onready var bg := $NinePatchRect
+@onready var credits := $RichTextLabel
+@onready var settings_button := $settings_button
+@onready var play_button := $play_button
+@onready var credits_button := $credits_button
+@onready var game_version := $version_text
+@onready var level_submenu := $level_select
+@onready var logo := $logo
+@onready var level_selector := $level_selector
+@onready var level_selector_button := $level_selector_button
+
 var buttons: Array
 
 
@@ -40,8 +45,11 @@ func _on_play_button_pressed() -> void:
 		i.visible = false
 	return_button.disabled = false
 	return_button.visible = true
+	if GlobalBus.game_won == true:
+		level_selector_button.visible = true
 	ui_level_submenu = true
 	logo.visible = false
+	SfxHandler.play_sfx("misc_menu.wav")
 
 func _on_settings_button_pressed() -> void:
 	# Visibility and disabling stuff
@@ -69,8 +77,9 @@ func _on_return_button_pressed() -> void:
 		return_button.disabled = true
 		return_button.visible = false
 		bg.visible = false
+		ui_settings = null
 		GlobalBus.save_configfile()
-	elif ui_credits:
+	elif ui_credits == true:
 		for i in buttons:
 			i.disabled = false
 			i.visible = true
@@ -85,7 +94,16 @@ func _on_return_button_pressed() -> void:
 			i.visible = true
 		level_submenu.visible = false
 		return_button.disabled = true
+		level_selector_button.visible = false
 		return_button.visible = false
+		ui_level_submenu = false
+	elif ui_level_selector == true:
+		ui_level_selector = false
+		level_submenu.visible = true
+		level_selector_button.visible = true
+		level_selector.visible = false
+		ui_level_submenu = true
+		logo.visible = false
 	SfxHandler.play_sfx("misc_menu.wav")
 
 func _on_credits_button_pressed() -> void:
@@ -113,3 +131,12 @@ func checking_shut_up():
 		if is_instance_of(child, WorldEnvironment):
 			worlder = child
 	worlder.environment.adjustment_brightness = (GlobalBus.brightness / 100)
+
+func _on_level_selector_button_pressed() -> void:
+	ui_level_submenu = false
+	return_button.disabled = false
+	ui_level_selector = true
+	level_submenu.visible = false
+	level_selector_button.visible = false
+	level_selector.visible = true
+	SfxHandler.play_sfx("misc_menu.wav")

@@ -39,7 +39,7 @@ offset_transform_enabled = true
 layout_mode = 2
 theme = ExtResource("3_lx4vd")
 theme_override_font_sizes/font_size = 20
-text = "New Game"
+text = "UI_LS_NG_TXT"
 
 [node name="load_game" type="Button" parent="HBoxContainer" unique_id=2005463674]
 layout_mode = 2
@@ -48,7 +48,7 @@ offset_transform_position = Vector2(10, 0)
 offset_transform_visual_only = false
 theme = ExtResource("3_lx4vd")
 theme_override_font_sizes/font_size = 20
-text = "Load Game"
+text = "UI_LS_LG_TXT"
 
 [node name="OptionButton" type="OptionButton" parent="." unique_id=1690250505]
 layout_mode = 0
@@ -61,7 +61,7 @@ selected = 0
 item_count = 2
 popup/item_0/text = "Normal"
 popup/item_0/id = 0
-popup/item_1/text = "Hard"
+popup/item_1/text = "MISC_HARD_TXT"
 popup/item_1/id = 1
 
 [connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]

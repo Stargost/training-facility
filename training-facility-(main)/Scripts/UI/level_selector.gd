@@ -19,6 +19,7 @@ var ui_depth: int = 0
 func _ready() -> void:
 	if GlobalBus.game_won_on_hard == true:
 		button_selector_hard.disabled = false
+		button_selector_hard.tooltip_text = ""
 
 func _on_selector_normal_pressed() -> void:
 	change_difficulty(0)
@@ -86,3 +87,22 @@ func change_difficulty(to_what: int):
 			ui_depth = 3
 		button_selector_hard.disabled = true
 		button_selector_normal.disabled = false
+
+func _on_visibility_changed() -> void:
+	await ready
+	var level_txt = TranslationServer.translate("UI_LS2_LVL_TXT")
+	var number_we_on: int = 1
+	
+	for i in n_set_one.get_children():
+		i.text = level_txt + " " + str(number_we_on)
+		number_we_on += 1
+	for i in n_set_two.get_children():
+		i.text = level_txt + " " + str(number_we_on)
+		number_we_on += 1
+	number_we_on = 1
+	for i in h_set_one.get_children():
+		i.text = level_txt + " " + str(number_we_on)
+		number_we_on += 1
+	for i in n_set_two.get_children():
+		i.text = level_txt + " " + str(number_we_on)
+		number_we_on += 1

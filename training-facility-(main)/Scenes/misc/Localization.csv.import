@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://buu2am7tqlgqa"
+
+[deps]
+
+files=["res://Scenes/misc/Localization.en.translation", "res://Scenes/misc/Localization.es.translation"]
+
+source_file="res://Scenes/misc/Localization.csv"
+dest_files=["res://Scenes/misc/Localization.en.translation", "res://Scenes/misc/Localization.es.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

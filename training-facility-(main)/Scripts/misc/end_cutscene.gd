@@ -33,6 +33,8 @@ func _ready() -> void:
 					i.texture = image2_hard
 				2:
 					i.texture = image3_hard
+		GlobalBus.game_won_on_hard = true
+	GlobalBus.game_won = true
 
 func _on_timer_timeout() -> void:
 	if inception_rate >= 1 and can_play_anim == true: # Start the fade animation for the text
